@@ -42,6 +42,7 @@ article + article { border-top: 1px solid var(--line); margin-top: 4rem; }
 
 <h2>Quyền truy cập</h2>
 <p>Quyền đọc thông báo, xem ứng dụng đang dùng, hiển thị trên ứng dụng khác và gửi thông báo đều không bắt buộc. Nếu không cấp, bạn vẫn tự ghi thu chi được. Bạn có thể thu hồi các quyền này trong Cài đặt của Android bất cứ lúc nào.</p>
+<p>Nếu bạn bật khóa app, Android kiểm tra vân tay, khuôn mặt hoặc mã khóa của máy và chỉ báo cho Tôi Nghèo kết quả đúng hay không. Ứng dụng không nhận được dữ liệu sinh trắc học.</p>
 
 <h2>Kết nối mạng</h2>
 <p>Ứng dụng chỉ tự kết nối mạng để tải bảng tỉ giá công khai từ <a href="https://www.exchangerate-api.com">ExchangeRate-API</a> (open.er-api.com), tối đa 12 giờ một lần. Yêu cầu tải không kèm dữ liệu trong sổ của bạn. Như mọi kết nối mạng, máy chủ này nhìn thấy địa chỉ IP của bạn.</p>
@@ -49,22 +50,26 @@ article + article { border-top: 1px solid var(--line); margin-top: 4rem; }
 
 <h2>Khi bạn chủ động chia sẻ</h2>
 <ul>
-<li><strong>Sao lưu:</strong> bạn chọn nơi cất file. File chứa các giao dịch, tên bạn bè, cài đặt và nguyên văn các thông báo chưa đọc được, trong đó có thể có số tài khoản và số dư. File không chứa ảnh. File không được mã hóa, vì vậy hãy cất ở nơi an toàn.</li>
+<li><strong>Sao lưu ra file:</strong> bạn chọn nơi cất file. File chứa các giao dịch, tên bạn bè, cài đặt và nguyên văn các thông báo chưa đọc được, trong đó có thể có số tài khoản và số dư. File không chứa ảnh. File không được mã hóa, vì vậy hãy cất ở nơi an toàn.</li>
 <li><strong>Nhắc bạn bè trả tiền:</strong> nội dung lời nhắc được chuyển sang ứng dụng nhắn tin mà bạn chọn.</li>
 <li><strong>Mở trang sản phẩm:</strong> liên kết bạn đã lưu được mở bằng trình duyệt hoặc ứng dụng mua sắm.</li>
 </ul>
 <p>Sau đó, dữ liệu do dịch vụ bạn chọn xử lý theo chính sách của họ.</p>
 
+<h2>Sao lưu tự động của Android</h2>
+<p>Nếu điện thoại có bật sao lưu và có khóa màn hình, Android 9 trở lên lưu một bản sao của sổ thu chi vào tài khoản Google của bạn để khôi phục khi cài lại ứng dụng hoặc đổi máy. Bản sao gồm giao dịch, tên bạn bè và cài đặt; không gồm ảnh, số dư và nguyên văn các thông báo chưa đọc được. Ứng dụng chỉ tạo bản sao khi Android mã hóa nó bằng khóa màn hình của bạn. Nhà phát triển không truy cập được bản sao này.</p>
+<p>Bạn có thể tắt trong Cài đặt của Tôi Nghèo, mục Sao lưu. Bản sao đã có được quản lý và xóa trong ứng dụng Google Drive, mục Bản sao lưu. Khi bạn chuyển dữ liệu sang điện thoại mới bằng công cụ của Android, sổ thu chi cũng được chuyển theo.</p>
+
 <h2>Thời gian lưu và cách xóa</h2>
 <ul>
 <li>Sổ thu chi được giữ cho đến khi bạn xóa.</li>
 <li>Thông báo chưa đọc được giữ khoảng 30 ngày. Bản quá hạn được xóa khi ứng dụng nhận thông báo tiếp theo từ ứng dụng bạn chọn.</li>
-<li>Để xóa hết, mở Cài đặt trong Tôi Nghèo và chọn Xóa toàn bộ dữ liệu, hoặc gỡ ứng dụng. File sao lưu nằm ngoài ứng dụng nên bạn cần tự xóa.</li>
+<li>Để xóa hết, mở Cài đặt trong Tôi Nghèo và chọn Xóa toàn bộ dữ liệu, hoặc gỡ ứng dụng. File sao lưu và bản sao trong tài khoản Google nằm ngoài ứng dụng nên bạn cần tự xóa.</li>
 </ul>
 <p>Nhà phát triển không giữ bản sao nào, nên không thể xem, khôi phục hay xóa dữ liệu thay bạn.</p>
 
 <h2>Bảo mật</h2>
-<p>Dữ liệu nằm trong vùng lưu trữ riêng mà Android không cho ứng dụng khác truy cập. Ứng dụng đã tắt sao lưu tự động lên đám mây và chỉ kết nối mạng qua HTTPS.</p>
+<p>Dữ liệu nằm trong vùng lưu trữ riêng mà Android không cho ứng dụng khác truy cập. Ứng dụng chỉ kết nối mạng qua HTTPS.</p>
 
 <h2>Google Play</h2>
 <p>Khi bạn cài ứng dụng từ Google Play, Google xử lý dữ liệu theo <a href="https://policies.google.com/privacy?hl=vi">chính sách của Google</a>. Google có thể cung cấp cho nhà phát triển số liệu cài đặt và báo cáo lỗi.</p>
@@ -93,6 +98,7 @@ article + article { border-top: 1px solid var(--line); margin-top: 4rem; }
 
 <h2>Permissions</h2>
 <p>Reading notifications, seeing which app is in use, displaying over other apps and sending notifications are all optional. Without them, you can still record income and spending yourself. You can withdraw these permissions in Android Settings at any time.</p>
+<p>If you turn on app lock, Android checks your fingerprint, face or phone PIN and tells Tôi Nghèo only whether it matched. The app never receives biometric data.</p>
 
 <h2>Internet use</h2>
 <p>The only connection the app makes by itself is to download public exchange rates from <a href="https://www.exchangerate-api.com">ExchangeRate-API</a> (open.er-api.com), at most once every 12 hours. The request carries none of your records. As with any internet connection, that server sees your IP address.</p>
@@ -100,22 +106,26 @@ article + article { border-top: 1px solid var(--line); margin-top: 4rem; }
 
 <h2>When you choose to share</h2>
 <ul>
-<li><strong>Backup:</strong> you choose where to save the file. It contains your transactions, friends' names, settings and the original text of notifications that could not be read, which may include account numbers and balances. It does not contain photos. The file is not encrypted, so keep it somewhere safe.</li>
+<li><strong>Backup file:</strong> you choose where to save the file. It contains your transactions, friends' names, settings and the original text of notifications that could not be read, which may include account numbers and balances. It does not contain photos. The file is not encrypted, so keep it somewhere safe.</li>
 <li><strong>Reminding a friend to pay:</strong> the reminder text is passed to the messaging app you choose.</li>
 <li><strong>Opening a product page:</strong> a link you saved opens in your browser or shopping app.</li>
 </ul>
 <p>From then on, the service you chose handles the data under its own policy.</p>
 
+<h2>Android's automatic backup</h2>
+<p>If backup is on and your phone has a screen lock, Android 9 or later saves a copy of your records to your Google account, so they can be restored when you reinstall the app or change phones. The copy contains transactions, friends' names and settings. It does not contain photos, balances or the original text of notifications that could not be read. The app only makes a copy when Android encrypts it with your screen lock. The developer cannot access this copy.</p>
+<p>You can turn this off in Tôi Nghèo's Settings, under Backup. Existing copies are managed and deleted in the Google Drive app, under Backups. When you move to a new phone with Android's transfer tool, your records are moved too.</p>
+
 <h2>Retention and deletion</h2>
 <ul>
 <li>Your records are kept until you delete them.</li>
 <li>Notifications that could not be read are kept for about 30 days. Expired ones are deleted when the app receives the next notification from an app you chose.</li>
-<li>To delete everything, open Settings in Tôi Nghèo and choose Delete all data, or uninstall the app. Backup files are stored outside the app, so you need to delete them yourself.</li>
+<li>To delete everything, open Settings in Tôi Nghèo and choose Delete all data, or uninstall the app. Backup files and the copy in your Google account are stored outside the app, so you need to delete them yourself.</li>
 </ul>
 <p>The developer holds no copy of your data and so cannot view, restore or delete it for you.</p>
 
 <h2>Security</h2>
-<p>Data is kept in private storage that Android does not let other apps access. Automatic cloud backup is turned off, and the app connects to the internet only over HTTPS.</p>
+<p>Data is kept in private storage that Android does not let other apps access. The app connects to the internet only over HTTPS.</p>
 
 <h2>Google Play</h2>
 <p>When you install the app from Google Play, Google handles data under <a href="https://policies.google.com/privacy?hl=en">Google's policy</a>. Google may give the developer installation figures and crash reports.</p>
